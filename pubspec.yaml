@@ -1,0 +1,7 @@
+name: lugha
+description: لغة برمجة عربية — النواة والمفسّر (اسم «lugha» اسم عمل مؤقت)
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.5.0
